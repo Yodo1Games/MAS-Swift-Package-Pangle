@@ -15,7 +15,7 @@ let package = Package(
         .package(url: "https://github.com/AppLovin/AppLovin-MAX-Swift-Package.git", exact: "13.6.4"),
         .package(url: "https://github.com/googleads/swift-package-manager-google-mobile-ads.git", exact: "13.11.0"),
         .package(url: "https://github.com/bytedance/AdsGlobalPackage.git", exact: "8.3.0-release.8"),
-        .package(url: "https://github.com/Yodo1Games/MAS-Swift-Package-Core.git", exact: "5.0.0-beta.5"),
+        .package(url: "https://github.com/Yodo1Games/MAS-Swift-Package-Core.git", exact: "5.0.0-beta.6"),
     ],
     targets: [
         // ==================== Yodo1MasMediationPangle ====================
@@ -31,8 +31,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "Yodo1MasMediationPangle",
-            url: "https://mas-artifacts.yodo1.com/5.0.0-beta.5/iOS/Pre/spm/Yodo1MasMediationPangle/Yodo1MasMediationPangle-5.0.0-beta.5.zip",
-            checksum: "7e1862877633063fbf561ab1682d6c00305d791cbdbefd41f5c31d0a90adb12d"
+            url: "https://mas-artifacts.yodo1.com/5.0.0-beta.6/iOS/Pre/spm/Yodo1MasMediationPangle/Yodo1MasMediationPangle-5.0.0-beta.6.zip",
+            checksum: "7a9d2f91407e465253e3f037f0959e3d5d96ce965759b69d9d02c71f3403d454"
         ),
         // ==================== Yodo1MasMediationPangle-AppLovinMediationByteDanceAdapter ====================
         .target(
@@ -46,7 +46,7 @@ let package = Package(
         ),
         .binaryTarget(
             name: "AppLovinMediationByteDanceAdapter",
-            url: "https://mas-artifacts.yodo1.com/5.0.0-beta.5/iOS/Pre/spm/Yodo1MasMediationPangle/AppLovinMediationByteDanceAdapter-5.0.0-beta.5.zip",
+            url: "https://mas-artifacts.yodo1.com/5.0.0-beta.6/iOS/Pre/spm/Yodo1MasMediationPangle/AppLovinMediationByteDanceAdapter-5.0.0-beta.6.zip",
             checksum: "aa69f105de006222fbd54da8bc14f70a02af39ea81b4f45c0abff4c45fd67ac0"
         ),
         // ==================== Yodo1MasMediationPangle-PangleAdapter ====================
@@ -61,7 +61,7 @@ let package = Package(
         ),
         .binaryTarget(
             name: "PangleAdapter",
-            url: "https://mas-artifacts.yodo1.com/5.0.0-beta.5/iOS/Pre/spm/Yodo1MasMediationPangle/PangleAdapter-5.0.0-beta.5.zip",
+            url: "https://mas-artifacts.yodo1.com/5.0.0-beta.6/iOS/Pre/spm/Yodo1MasMediationPangle/PangleAdapter-5.0.0-beta.6.zip",
             checksum: "e015cc4319f932e6dd76dc702faf46b43d191ca4d3df61c985bba3c6a9102e15"
         ),
     ]
